@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual envs
+venv/
+.env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Data / artifacts (decide with team)
+data/*/pdfs/
+data/*/extracted_text/
+
+# OS
+.DS_Store
+Thumbs.db
